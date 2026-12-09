@@ -1,0 +1,286 @@
+{
+  "summary": {
+    "retain": {
+      "mean_first_usable_ms": 112.5,
+      "mean_pre_seal_wait_ms": 0.24189362511606305,
+      "mean_retained_state_bytes": 360760,
+      "mean_seats_filled": 3,
+      "rounds_with_empty_seat": 0
+    },
+    "drop": {
+      "mean_first_usable_ms": 112.5,
+      "mean_pre_seal_wait_ms": 0.026948812319460558,
+      "mean_retained_state_bytes": 14216,
+      "mean_seats_filled": 2,
+      "rounds_with_empty_seat": 16
+    }
+  },
+  "per_round": {
+    "retain": [
+      {
+        "round": 1,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.10307699994882569,
+        "retained_state_bytes": 343808,
+        "seats_filled": 3,
+        "total_ms": 24.502460000803694
+      },
+      {
+        "round": 2,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.11786699906224385,
+        "retained_state_bytes": 353024,
+        "seats_filled": 3,
+        "total_ms": 31.13433399994392
+      },
+      {
+        "round": 3,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.22340199939208105,
+        "retained_state_bytes": 367232,
+        "seats_filled": 3,
+        "total_ms": 34.54020400022273
+      },
+      {
+        "round": 4,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.1012860011542216,
+        "retained_state_bytes": 326272,
+        "seats_filled": 3,
+        "total_ms": 16.58874900022056
+      },
+      {
+        "round": 5,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.1184920001833234,
+        "retained_state_bytes": 337536,
+        "seats_filled": 3,
+        "total_ms": 24.163565001799725
+      },
+      {
+        "round": 6,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.10174300041398965,
+        "retained_state_bytes": 397696,
+        "seats_filled": 3,
+        "total_ms": 27.59093200074858
+      },
+      {
+        "round": 7,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.05253800190985203,
+        "retained_state_bytes": 391424,
+        "seats_filled": 3,
+        "total_ms": 19.94274599928758
+      },
+      {
+        "round": 8,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.08007799988263287,
+        "retained_state_bytes": 385152,
+        "seats_filled": 3,
+        "total_ms": 33.59326400095597
+      },
+      {
+        "round": 9,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.09861899889074266,
+        "retained_state_bytes": 331520,
+        "seats_filled": 3,
+        "total_ms": 21.445943999424344
+      },
+      {
+        "round": 10,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.0861610024003312,
+        "retained_state_bytes": 391040,
+        "seats_filled": 3,
+        "total_ms": 20.413508002093295
+      },
+      {
+        "round": 11,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.5460079992190003,
+        "retained_state_bytes": 337664,
+        "seats_filled": 3,
+        "total_ms": 24.050405001617037
+      },
+      {
+        "round": 12,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.12170099944341928,
+        "retained_state_bytes": 386688,
+        "seats_filled": 3,
+        "total_ms": 25.609598000301048
+      },
+      {
+        "round": 13,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.1485739994677715,
+        "retained_state_bytes": 358912,
+        "seats_filled": 3,
+        "total_ms": 42.11214400129393
+      },
+      {
+        "round": 14,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.07182899935287423,
+        "retained_state_bytes": 347904,
+        "seats_filled": 3,
+        "total_ms": 31.14508299768204
+      },
+      {
+        "round": 15,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 1.8082200003846083,
+        "retained_state_bytes": 351360,
+        "seats_filled": 3,
+        "total_ms": 47.44535099962377
+      },
+      {
+        "round": 16,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.09070300075109117,
+        "retained_state_bytes": 364928,
+        "seats_filled": 3,
+        "total_ms": 38.60232300212374
+      }
+    ],
+    "drop": [
+      {
+        "round": 1,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.02695700095500797,
+        "retained_state_bytes": 11136,
+        "seats_filled": 2,
+        "total_ms": 14.695950998429907
+      },
+      {
+        "round": 2,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.01599899769644253,
+        "retained_state_bytes": 14208,
+        "seats_filled": 2,
+        "total_ms": 10.09619899923564
+      },
+      {
+        "round": 3,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.022956999600864947,
+        "retained_state_bytes": 17024,
+        "seats_filled": 2,
+        "total_ms": 17.451319999963744
+      },
+      {
+        "round": 4,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.025540000933688134,
+        "retained_state_bytes": 11520,
+        "seats_filled": 2,
+        "total_ms": 35.98723799950676
+      },
+      {
+        "round": 5,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.021790001483168453,
+        "retained_state_bytes": 11904,
+        "seats_filled": 2,
+        "total_ms": 29.059590000542812
+      },
+      {
+        "round": 6,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.02487299934728071,
+        "retained_state_bytes": 18432,
+        "seats_filled": 2,
+        "total_ms": 10.903771999437595
+      },
+      {
+        "round": 7,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.021081999875605106,
+        "retained_state_bytes": 10240,
+        "seats_filled": 2,
+        "total_ms": 9.75838700105669
+      },
+      {
+        "round": 8,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.024582001060480252,
+        "retained_state_bytes": 16000,
+        "seats_filled": 2,
+        "total_ms": 22.086069999204483
+      },
+      {
+        "round": 9,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.06920400119270198,
+        "retained_state_bytes": 13696,
+        "seats_filled": 2,
+        "total_ms": 24.849270997947315
+      },
+      {
+        "round": 10,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.014706998626934364,
+        "retained_state_bytes": 22784,
+        "seats_filled": 2,
+        "total_ms": 10.986725999828195
+      },
+      {
+        "round": 11,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.018874001398216933,
+        "retained_state_bytes": 13568,
+        "seats_filled": 2,
+        "total_ms": 8.6262490003719
+      },
+      {
+        "round": 12,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.045288998080650344,
+        "retained_state_bytes": 17792,
+        "seats_filled": 2,
+        "total_ms": 17.900625000038417
+      },
+      {
+        "round": 13,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.010748997738119215,
+        "retained_state_bytes": 13184,
+        "seats_filled": 2,
+        "total_ms": 35.59288700125762
+      },
+      {
+        "round": 14,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.02258200038340874,
+        "retained_state_bytes": 12032,
+        "seats_filled": 2,
+        "total_ms": 11.683057000482222
+      },
+      {
+        "round": 15,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.04099700163351372,
+        "retained_state_bytes": 11520,
+        "seats_filled": 2,
+        "total_ms": 11.543566000909777
+      },
+      {
+        "round": 16,
+        "first_usable_ms": 112.5,
+        "pre_seal_wait_ms": 0.024998997105285525,
+        "retained_state_bytes": 12416,
+        "seats_filled": 2,
+        "total_ms": 13.782384001387982
+      }
+    ]
+  },
+  "same_rubric": [
+    "first_usable_ms",
+    "pre_seal_wait_ms",
+    "retained_state_bytes",
+    "seats_filled"
+  ]
+}

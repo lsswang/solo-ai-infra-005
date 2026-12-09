@@ -1,0 +1,75 @@
+{
+  "runs": [
+    {
+      "run": 1,
+      "cold": true,
+      "elapsed_ms": 2366.2498789999518,
+      "scoring_plus_seating_ms": 1165.7748430006905,
+      "seats": 192,
+      "rss_mb": 638.66015625,
+      "verify_ok": true
+    },
+    {
+      "run": 2,
+      "cold": true,
+      "elapsed_ms": 2621.197561998997,
+      "scoring_plus_seating_ms": 1022.9034900003171,
+      "seats": 192,
+      "rss_mb": 640.38671875,
+      "verify_ok": true
+    },
+    {
+      "run": 3,
+      "cold": false,
+      "elapsed_ms": 3092.8090819979843,
+      "scoring_plus_seating_ms": 1771.1632449972967,
+      "seats": 192,
+      "rss_mb": 640.4296875,
+      "verify_ok": true
+    },
+    {
+      "run": 4,
+      "cold": false,
+      "elapsed_ms": 1955.222133998177,
+      "scoring_plus_seating_ms": 1159.106803999748,
+      "seats": 192,
+      "rss_mb": 640.4296875,
+      "verify_ok": true
+    },
+    {
+      "run": 5,
+      "cold": false,
+      "elapsed_ms": 2434.9953070013726,
+      "scoring_plus_seating_ms": 1120.8612920017913,
+      "seats": 192,
+      "rss_mb": 640.4296875,
+      "verify_ok": true
+    },
+    {
+      "run": 6,
+      "cold": false,
+      "elapsed_ms": 3308.5068559994397,
+      "scoring_plus_seating_ms": 1934.0948360004404,
+      "seats": 192,
+      "rss_mb": 640.4375,
+      "verify_ok": true
+    },
+    {
+      "run": 7,
+      "cold": false,
+      "elapsed_ms": 2939.3988920019183,
+      "scoring_plus_seating_ms": 1563.9802280020376,
+      "seats": 192,
+      "rss_mb": 640.44140625,
+      "verify_ok": true
+    }
+  ],
+  "runs_count": 7,
+  "median_warm_ms": 2939.3988920019183,
+  "median_warm_s": 2.9393988920019183,
+  "median_under_12s": true,
+  "peak_combined_rss_mb": 640.44140625,
+  "peak_under_1GiB": true,
+  "all_verified": true,
+  "seats_per_run": 192
+}

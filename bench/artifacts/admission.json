@@ -1,0 +1,225 @@
+{
+  "complete_fill_and_tail": [
+    {
+      "round": 1,
+      "seats": [
+        [
+          1,
+          1.827111
+        ],
+        [
+          2,
+          1.777432
+        ],
+        [
+          3,
+          1.747079
+        ]
+      ],
+      "filled": 3,
+      "tail": 46
+    },
+    {
+      "round": 2,
+      "seats": [
+        [
+          1,
+          1.830533
+        ],
+        [
+          2,
+          1.773501
+        ],
+        [
+          3,
+          1.74707
+        ]
+      ],
+      "filled": 3,
+      "tail": 46
+    },
+    {
+      "round": 3,
+      "seats": [
+        [
+          1,
+          1.829036
+        ],
+        [
+          2,
+          1.777375
+        ],
+        [
+          3,
+          1.74669
+        ]
+      ],
+      "filled": 3,
+      "tail": 46
+    },
+    {
+      "round": 4,
+      "seats": [
+        [
+          1,
+          1.827529
+        ],
+        [
+          2,
+          1.777677
+        ],
+        [
+          3,
+          1.746889
+        ]
+      ],
+      "filled": 3,
+      "tail": 46
+    },
+    {
+      "round": 5,
+      "seats": [
+        [
+          1,
+          1.830015
+        ],
+        [
+          2,
+          1.777153
+        ],
+        [
+          3,
+          1.724725
+        ]
+      ],
+      "filled": 3,
+      "tail": 46
+    },
+    {
+      "round": 6,
+      "seats": [
+        [
+          1,
+          1.827549
+        ],
+        [
+          2,
+          1.774827
+        ],
+        [
+          3,
+          1.719874
+        ]
+      ],
+      "filled": 3,
+      "tail": 46
+    },
+    {
+      "round": 7,
+      "seats": [
+        [
+          1,
+          1.829343
+        ],
+        [
+          2,
+          1.770212
+        ],
+        [
+          3,
+          1.721073
+        ]
+      ],
+      "filled": 3,
+      "tail": 46
+    },
+    {
+      "round": 8,
+      "seats": [
+        [
+          1,
+          1.830525
+        ],
+        [
+          2,
+          1.775426
+        ],
+        [
+          3,
+          1.723228
+        ]
+      ],
+      "filled": 3,
+      "tail": 46
+    }
+  ],
+  "equal_score_cross_worker": {
+    "seats": [
+      [
+        1,
+        1.8271107011874543
+      ],
+      [
+        2,
+        1.777432393002015
+      ],
+      [
+        3,
+        1.7470793928262558
+      ],
+      [
+        4,
+        1.7470793928262558
+      ],
+      [
+        5,
+        1.7470793928262558
+      ]
+    ],
+    "bitwise_vs_scorer": true
+  },
+  "cancellation_promotion": {
+    "canceled_item": 1,
+    "seats_after": [
+      [
+        2,
+        1.777432
+      ],
+      [
+        3,
+        1.747079
+      ],
+      [
+        4,
+        1.747079
+      ]
+    ],
+    "promoted_item": 4
+  },
+  "late_canceled_result": {
+    "report": [
+      {
+        "item_no": 1,
+        "accepted": false,
+        "status": "late_dropped",
+        "reason": "late result of canceled sample dropped; reservation window still open"
+      }
+    ],
+    "seats_unchanged": [
+      2,
+      3,
+      4
+    ],
+    "receipt_digest_same_as_baseline": "26ec1315bed2e5eb3614d0fa13ba2e092728c5ba1c4943e7fbd175507923e92d"
+  },
+  "replace_before_vs_after_seal": {
+    "before": {
+      "old_status": "superseded",
+      "new_accepted": true
+    },
+    "after": {
+      "accepted": false,
+      "status": "expired_dropped"
+    }
+  }
+}

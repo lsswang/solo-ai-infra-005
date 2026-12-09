@@ -1,0 +1,103 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "tie_items": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tie_score_repr": "1.7470793928262558",
+      "tie_bitwise_identical": true,
+      "seat3_winner": 3,
+      "tie_occupies_seats": [
+        3
+      ],
+      "reserve_head": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "cross_worker_bitwise": true,
+      "min_neighbor_abs_diff": 0.03035300017575926,
+      "neighbor_gap_gt_2e-9": true
+    },
+    {
+      "round": 2,
+      "tie_items": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tie_score_repr": "1.7470698142843075",
+      "tie_bitwise_identical": true,
+      "seat3_winner": 3,
+      "tie_occupies_seats": [
+        3
+      ],
+      "reserve_head": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "cross_worker_bitwise": true,
+      "min_neighbor_abs_diff": 0.0264308152451731,
+      "neighbor_gap_gt_2e-9": true
+    },
+    {
+      "round": 3,
+      "tie_items": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tie_score_repr": "1.7466904160188257",
+      "tie_bitwise_identical": true,
+      "seat3_winner": 3,
+      "tie_occupies_seats": [
+        3
+      ],
+      "reserve_head": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "cross_worker_bitwise": true,
+      "min_neighbor_abs_diff": 0.03068440664337757,
+      "neighbor_gap_gt_2e-9": true
+    },
+    {
+      "round": 4,
+      "tie_items": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tie_score_repr": "1.7468885451381748",
+      "tie_bitwise_identical": true,
+      "seat3_winner": 3,
+      "tie_occupies_seats": [
+        3
+      ],
+      "reserve_head": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "cross_worker_bitwise": true,
+      "min_neighbor_abs_diff": 0.030788789139119865,
+      "neighbor_gap_gt_2e-9": true
+    }
+  ],
+  "all_ties_exact": true,
+  "all_neighbors_gt_2e-9": true,
+  "all_cross_worker_bitwise": true
+}

@@ -1,0 +1,12 @@
+{
+  "n_items": 3072,
+  "per_item_ms": 583.1124280011863,
+  "batched_ms": 1187.4594790024275,
+  "two_worker_reversed_ms": 995.5024629998661,
+  "bitwise_peritem_vs_batched": true,
+  "bitwise_peritem_vs_workers": true,
+  "maxdiff_peritem_vs_batched": 0.0,
+  "maxdiff_peritem_vs_workers": 0.0,
+  "max_abs_dev_vs_independent_reference": 6.661338147750939e-16,
+  "tolerance_1e-9_pass": true
+}
